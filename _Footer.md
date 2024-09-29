@@ -4,6 +4,8 @@
 
 [ЛК УВ](https://lkuv.gosuslugi.ru/paip-portal/#/main)
 
+[ЕСКС](https://info.gosuslugi.ru/esks/)
+
 [ВКУ](https://vku.test.gosuslugi.ru)
 
 [Сайт МПТ](https://minpromtorg.gov.ru/)
