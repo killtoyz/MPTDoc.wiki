@@ -1,0 +1,174 @@
+{
+  "main": {
+    "id": "a3ced1872ccb4b11",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7820e074a18b62e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5b6d14400af1050",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e6e692d9ec364d17",
+    "type": "split",
+    "children": [
+      {
+        "id": "93c8ed4313b15799",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b0ea1a303eac5ab9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "44295b254a4578dc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "b464407673ff2f9c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a4cef3b968f9b018",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b7ab695a1d208d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f1411ca9ee5ed723",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "bb947edd33ed13d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "e3bbe4885ef272ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "f4d0ddfb401aaff5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "f4d0ddfb401aaff5",
+  "lastOpenFiles": [
+    "[org]Справочная информация.md",
+    "[_rules]Правила ведения документации.md",
+    "[_doc]Как пользоваться документацией.md",
+    "_Footer.md",
+    "[test]Тестирование.md",
+    "[support]Тех.поддержка.md",
+    "[tech]Техническая документация.md",
+    "[term]Глоссарий.md",
+    "Home.md",
+    "2024-10-28.md",
+    "Без названия.canvas",
+    "[road]Дорожная карта.md",
+    "[adm]Администрирование.md"
+  ]
+}
