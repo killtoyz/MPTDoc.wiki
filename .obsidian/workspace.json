@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "383060dffc3dd6ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "0b2694f8b0228bba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82ecc6bb37b3eb48",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ff7e71bf7bd2c482",
+    "type": "split",
+    "children": [
+      {
+        "id": "be32f1ee484fceda",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba6357ae879881e5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "72c291a9ac2f3851",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "3d75ce16d7abcb58",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a0b6668c00679265",
+    "type": "split",
+    "children": [
+      {
+        "id": "157ffb443c08a83d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae587d651cb1d240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для [_doc]Как пользоваться документацией"
+            }
+          },
+          {
+            "id": "16f42e6eb3345631",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из [_doc]Как пользоваться документацией"
+            }
+          },
+          {
+            "id": "ee4c4e8e5f511c4b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "496dde48c9bb8425",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Встречи/Конструктор. Авиация.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Конструктор. Авиация"
+            }
+          },
+          {
+            "id": "719d026c5f0c843f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "7d5c88e2deb3210b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "workspaces:Пространства": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false
+    }
+  },
+  "active": "719d026c5f0c843f",
+  "lastOpenFiles": [
+    "Проверки/Конструктор. Авиация.md",
+    "Проверки",
+    "Встречи/Конструктор. Авиация.md",
+    "Встречи",
+    "АИС ГУ/Техпод/[vku]ВКУ.md",
+    "АИС ГУ/Техпод/[term]Глоссарий.md",
+    "АИС ГУ/Техпод/[tech]Техническая документация.md",
+    "АИС ГУ/Техпод/[support]Тех.поддержка.md",
+    "АИС ГУ/Техпод/[org]Справочная информация.md",
+    "АИС ГУ/Техпод/[adm]Администрирование.md",
+    "АИС ГУ/Техпод/[_rules]Правила ведения документации.md",
+    "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
+    "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+    "АИС ГУ/Конструктор/Компоненты/EpguComponent.md",
+    "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
+    "АИС ГУ/Конструктор/Стейты.md",
+    "АИС ГУ/Конструктор/Стейджи.md",
+    "АИС ГУ/Конструктор/Конфигурационный JSON-файл.md",
+    "АИС ГУ/Конструктор/Конструктор.md",
+    "АИС ГУ/Конструктор/Компоненты",
+    "АИС ГУ/Техпод",
+    "АИС ГУ/Конструктор",
+    "АИС ГУ",
+    "_Footer.md",
+    "Home.md"
+  ]
+}
