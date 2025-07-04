@@ -170,6 +170,20 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "7d5c88e2deb3210b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
           }
         ],
         "currentTab": 4
@@ -180,6 +194,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "workspaces:Пространства": false,
       "switcher:Меню быстрого перехода": false,
       "graph:Граф": false,
       "canvas:Создать новый холст": false,
@@ -190,7 +205,7 @@
       "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "82ecc6bb37b3eb48",
+  "active": "719d026c5f0c843f",
   "lastOpenFiles": [
     "_Footer.md",
     "Home.md",
