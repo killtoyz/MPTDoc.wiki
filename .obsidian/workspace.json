@@ -1,51 +1,42 @@
 {
   "main": {
-    "id": "f81a39a4d9f70baa",
+    "id": "a3ced1872ccb4b11",
     "type": "split",
     "children": [
       {
-        "id": "9a36a07bad33b317",
+        "id": "a7820e074a18b62e",
         "type": "tabs",
         "children": [
           {
-            "id": "3828f4675dc22b43",
+            "id": "d5b6d14400af1050",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Проверка Конструктор/Авиация.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "aFile": "Конструктор/Конструктор.md",
+                "bFile": "Конструктор/Конструктор.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Авиация"
+              "icon": "diff",
+              "title": "Diff: Конструктор"
             }
           }
-        ]
+        ],
+        "stacked": true
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "a068273531a3c3fe",
+    "id": "e6e692d9ec364d17",
     "type": "split",
     "children": [
       {
-        "id": "012164dd9412802b",
+        "id": "93c8ed4313b15799",
         "type": "tabs",
         "children": [
           {
-            "id": "38636051b78deeb4",
+            "id": "b0ea1a303eac5ab9",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -58,7 +49,7 @@
             }
           },
           {
-            "id": "7ef30c5326218ede",
+            "id": "44295b254a4578dc",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -75,13 +66,13 @@
             }
           },
           {
-            "id": "0082c65c53ceaa3f",
+            "id": "b464407673ff2f9c",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
               "state": {},
               "icon": "lucide-bookmark",
-              "title": "Bookmarks"
+              "title": "Закладки"
             }
           }
         ]
@@ -91,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "07d515640aacdb42",
+    "id": "a4cef3b968f9b018",
     "type": "split",
     "children": [
       {
-        "id": "3b886677d9ec749c",
+        "id": "2b7ab695a1d208d3",
         "type": "tabs",
         "children": [
           {
-            "id": "b86289653abd3c45",
+            "id": "f1411ca9ee5ed723",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Конструктор/Стейты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,69 +104,51 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Стейты"
+              "title": "Обратные ссылки"
             }
           },
           {
-            "id": "407c676a17c7be05",
+            "id": "bb947edd33ed13d6",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Конструктор/Компоненты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из Компоненты"
+              "title": "Исходящие ссылки"
             }
           },
           {
-            "id": "50585b6ba0ed4c24",
+            "id": "e3bbe4885ef272ba",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
+                "useHierarchy": true
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "Теги"
             }
           },
           {
-            "id": "4ffe4e842f539d45",
+            "id": "f4d0ddfb401aaff5",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Конструктор/Стейты.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Стейты"
+              "title": "Структура"
             }
           },
           {
-            "id": "d8c89b8c9a43eca4",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "All properties"
-            }
-          },
-          {
-            "id": "b106ea90b1984dda",
+            "id": "5fe4e10c05a22883",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -186,7 +158,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -200,32 +172,40 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "workspaces:Пространства": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:Создать новый чертеж": false
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3828f4675dc22b43",
+  "active": "d5b6d14400af1050",
   "lastOpenFiles": [
+    "Конструктор/Конструктор.md",
+    "[org]Справочная информация.md",
+    "[adm]Администрирование.md",
+    "[_rules]Правила ведения документации.md",
+    "[_doc]Как пользоваться документацией.md",
+    "Конструктор/Стейджи.md",
+    "Конструктор/Стейты.md",
+    "Конструктор/Конфигурационный JSON-файл.md",
+    "Конструктор/Компоненты/Общая информация.md",
     "Конструктор/Компоненты/EpguComponent.md",
     "Конструктор/Компоненты/SedoComponent.md",
-    "Конструктор/Компоненты/Общая информация.md",
-    "Конструктор/Стейты.md",
-    "Конструктор/Компоненты",
     "Проверка Конструктор/Авиация.md",
-    "Конструктор/Конструктор.md",
+    "Проверка Конструктор",
     "Подготовка к встречам. Конструктор/Вопросы.md",
     "Подготовка к встречам. Конструктор",
-    "Конструктор/Стейджи.md",
-    "Конструктор/Конфигурационный JSON-файл.md",
-    "Excalidraw/Drawing 2025-07-02 16.42.37.excalidraw.md",
-    "Excalidraw",
-    "Проверка Конструктор/Без названия.canvas",
-    "Проверка Конструктор",
-    "().md",
-    "стейтами.md",
-    "конфигурационных JSON-файлов.md",
-    "Конструктор.md",
-    "Конструктор"
+    "Конструктор/Компоненты",
+    "Конструктор",
+    "[road]Дорожная карта.md",
+    "[support]Тех.поддержка.md",
+    "[tech]Техническая-документация.md",
+    "[term]Глоссарий.md",
+    "[test]Тестирование.md",
+    "[userStory]Пользовательские сценарии.md",
+    "[vku]ВКУ.md",
+    "Home.md",
+    "_Footer.md",
+    "[tech]Техническая документация.md",
+    "2024-10-28.md",
+    "Без названия.canvas"
   ]
 }
