@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+                "file": "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Общая информация"
+              "title": "SedoComponent"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+                "file": "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура Общая информация"
+              "title": "Структура SedoComponent"
             }
           },
           {
@@ -194,8 +194,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ba6357ae879881e5",
+  "active": "82ecc6bb37b3eb48",
   "lastOpenFiles": [
+    "АИС ГУ/Конструктор/Компоненты/EpguComponent.md",
+    "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
     "Home.md",
     "_Footer.md",
     "Проверки/Конструктор. Авиация.md",
@@ -211,9 +213,7 @@
     "АИС ГУ/Техпод/[support]Тех.поддержка.md",
     "АИС ГУ/Техпод/[adm]Администрирование.md",
     "АИС ГУ/Техпод",
-    "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
     "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
-    "АИС ГУ/Конструктор/Компоненты/EpguComponent.md",
     "АИС ГУ/Конструктор/Стейты.md",
     "АИС ГУ/Конструктор/Стейджи.md",
     "АИС ГУ/Конструктор/Конфигурационный JSON-файл.md",
