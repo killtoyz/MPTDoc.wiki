@@ -1,19 +1,19 @@
 {
   "main": {
-    "id": "a3ced1872ccb4b11",
+    "id": "383060dffc3dd6ae",
     "type": "split",
     "children": [
       {
-        "id": "a7820e074a18b62e",
+        "id": "0b2694f8b0228bba",
         "type": "tabs",
         "children": [
           {
-            "id": "d5b6d14400af1050",
+            "id": "82ecc6bb37b3eb48",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,25 +28,24 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Общая информация"
+              "title": "[_doc]Как пользоваться документацией"
             }
           }
-        ],
-        "stacked": true
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "e6e692d9ec364d17",
+    "id": "ff7e71bf7bd2c482",
     "type": "split",
     "children": [
       {
-        "id": "93c8ed4313b15799",
+        "id": "be32f1ee484fceda",
         "type": "tabs",
         "children": [
           {
-            "id": "b0ea1a303eac5ab9",
+            "id": "ba6357ae879881e5",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -59,7 +58,7 @@
             }
           },
           {
-            "id": "44295b254a4578dc",
+            "id": "72c291a9ac2f3851",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -76,7 +75,7 @@
             }
           },
           {
-            "id": "b464407673ff2f9c",
+            "id": "3d75ce16d7abcb58",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -92,19 +91,20 @@
     "width": 300
   },
   "right": {
-    "id": "a4cef3b968f9b018",
+    "id": "a0b6668c00679265",
     "type": "split",
     "children": [
       {
-        "id": "2b7ab695a1d208d3",
+        "id": "157ffb443c08a83d",
         "type": "tabs",
         "children": [
           {
-            "id": "f1411ca9ee5ed723",
+            "id": "ae587d651cb1d240",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,52 +114,55 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки"
+              "title": "Обратные ссылки для [_doc]Как пользоваться документацией"
             }
           },
           {
-            "id": "bb947edd33ed13d6",
+            "id": "16f42e6eb3345631",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки"
+              "title": "Исходящие ссылки из [_doc]Как пользоваться документацией"
             }
           },
           {
-            "id": "e3bbe4885ef272ba",
+            "id": "ee4c4e8e5f511c4b",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "Теги"
             }
           },
           {
-            "id": "f4d0ddfb401aaff5",
+            "id": "496dde48c9bb8425",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+                "file": "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура Общая информация"
+              "title": "Структура [_doc]Как пользоваться документацией"
             }
           },
           {
-            "id": "5fe4e10c05a22883",
+            "id": "719d026c5f0c843f",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -183,41 +186,36 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "d5b6d14400af1050",
+  "active": "82ecc6bb37b3eb48",
   "lastOpenFiles": [
+    "_Footer.md",
+    "Home.md",
+    "Проверки/Конструктор. Авиация.md",
+    "Проверки",
+    "Встречи/Конструктор. Авиация.md",
+    "Встречи",
     "АИС ГУ/Техпод/[_doc]Как пользоваться документацией.md",
     "АИС ГУ/Техпод/[_rules]Правила ведения документации.md",
-    "АИС ГУ/Техпод/[adm]Администрирование.md",
-    "АИС ГУ/Техпод/[org]Справочная информация.md",
     "АИС ГУ/Техпод/[support]Тех.поддержка.md",
-    "АИС ГУ/Техпод/[term]Глоссарий.md",
-    "АИС ГУ/Техпод/[vku]ВКУ.md",
-    "Встречи/Конструктор. Авиация.md",
-    "Проверки/Конструктор. Авиация.md",
     "АИС ГУ/Техпод/[tech]Техническая документация.md",
-    "Home.md",
-    "_Footer.md",
-    "АИС ГУ",
-    "АИС ГУ/Конструктор/Стейты.md",
+    "АИС ГУ/Техпод/[vku]ВКУ.md",
+    "АИС ГУ/Техпод/[org]Справочная информация.md",
+    "АИС ГУ/Техпод/[term]Глоссарий.md",
+    "АИС ГУ/Техпод/[adm]Администрирование.md",
     "АИС ГУ/Техпод",
+    "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
+    "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
+    "АИС ГУ/Конструктор/Компоненты/EpguComponent.md",
+    "АИС ГУ/Конструктор/Стейты.md",
     "АИС ГУ/Конструктор/Стейджи.md",
     "АИС ГУ/Конструктор/Конфигурационный JSON-файл.md",
     "АИС ГУ/Конструктор/Конструктор.md",
-    "[userStory]Пользовательские сценарии.md",
-    "[test]Тестирование.md",
-    "[road]Дорожная карта.md",
-    "АИС ГУ/Конструктор/Компоненты/Общая информация.md",
-    "АИС ГУ/Конструктор/Компоненты/EpguComponent.md",
-    "АИС ГУ/Конструктор/Компоненты/SedoComponent.md",
-    "Проверки",
-    "Встречи",
     "АИС ГУ/Конструктор/Компоненты",
     "АИС ГУ/Конструктор",
-    "2024-10-28.md",
-    "Без названия.canvas"
+    "АИС ГУ"
   ]
 }
